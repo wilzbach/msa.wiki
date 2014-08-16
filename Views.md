@@ -3,12 +3,12 @@
 Views properties
 ------------------
 
-`el` – Each view has a DOM element it is managing. el is a reference to this DOM element. It can be set from the parent or it can be created and set from within the view itself.
-`$el` – A jQuery-wrapped version of el.
-`model` – Each view will likely be dealing with a model specified using the model property.
-`collection` – Or the view will be dealing with a collection specified using the collection property.
-`tagName` – default: div (will be used to create the DOM element `el`)
-`className` – If the view automatically creates a DOM element because el wasn’t set through the constructor, the automatically-created DOM element will receive a CSS class name as specified by the className property.
+* `el` – Each view has a DOM element it is managing. el is a reference to this DOM element. It can be set from the parent or it can be created and set from within the view itself.
+* `$el` – A jQuery-wrapped version of el.
+* `model` – Each view will likely be dealing with a model specified using the model property.
+* `collection` – Or the view will be dealing with a collection specified using the collection property.
+* `tagName` – default: div (will be used to create the DOM element `el`)
+* `className` – If the view automatically creates a DOM element because el wasn’t set through the constructor, the automatically-created DOM element will receive a CSS class name as specified by the className property.
 
 Guidelines
 ----------
