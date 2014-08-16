@@ -1,3 +1,5 @@
+> “At a technical level, a Backbone view is simply a JavaScript object that manages a specific DOM element and its descendants.”
+
 View
 -----
 
