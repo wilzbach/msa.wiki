@@ -1,4 +1,3 @@
-
 ### Used libraries
 
 * [coffeescript](https://github.com/jashkenas/coffee-script)
@@ -9,7 +8,7 @@
 * [coffeelint](http://www.coffeelint.org/)
 * [PhantomJS](http://phantomjs.org/)
 
-... a lot more.
+... a lot more (see the package.json).
 
 ### Used libraries for the documentation
 
