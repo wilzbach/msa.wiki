@@ -38,6 +38,14 @@ msa.on "column:mousein", (data) ->
 msa.on "column:mouseout", (data) ->
 ```
 
+#### Meta info
+
+```ruby
+msa.on "meta:click", (data) ->
+msa.on "meta:mousein", (data) ->
+msa.on "meta:mouseout", (data) ->
+```
+
 #### Sequence events
 
 ```ruby
