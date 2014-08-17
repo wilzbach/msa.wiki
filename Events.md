@@ -1,47 +1,57 @@
 ### Event system
 
+This component behaves according to the [BioJS 2 events guidelines]{https://github.com/biojs/biojs2/wiki/Event-systems). This means that the (1) Observer pattern is used and (2) the function have the same name `on`, `off`, `once`.
+
+However this component uses the mediator pattern, so you might listen to `g` - the event bus.
+
 #### Rows
 
 ```ruby
 # residues
-@msa.on "residue:click", (data) ->
-@msa.on "residue:mouseover", (data) ->
-@msa.on "residue:mouseout", (data) ->
+msa.on "residue:click", (data) ->
+msa.on "residue:mousein", (data) ->
+msa.on "residue:mouseout", (data) ->
 ```
 data consists of
 
 ```ruby
-colPos: 
-rowPos:
-container: div container of the event
+seqId: row
+rowPos: columnid
+evt: original event
 ```
 
 #### Rows
 
 ```ruby
 # rows (click done by the label)
-@msa.on "row:click", (data) ->
-@msa.on "row:mouseover", (data) ->
-@msa.on "row:mouseout", (data) ->
+msa.on "row:click", (data) ->
+msa.on "row:mousein", (data) ->
+msa.on "row:mouseout", (data) ->
 ```
 
 #### Columns
 
 ```ruby
 # click done by the
-@msa.on "column:click", (data) ->
-@msa.on "column:mouseover", (data) ->
-@msa.on "column:mouseout", (data) ->
+msa.on "column:click", (data) ->
+msa.on "column:mousein", (data) ->
+msa.on "column:mouseout", (data) ->
 ```
 
 #### Sequence events
 
 ```ruby
-@msa.on "seq:add" # data = sequence object
+msa.on "seq:add" # data = sequence object
 ```
 
 #### Further events
 
 ```ruby
-@msa.on "redraw"
+msa.on "redraw"
+```
+
+You can also listen to any change of any model. See Backbone [`listenTo`](http://backbonejs.org/#View-extend) for more details.
+
+```
+msa.g.zoomer.on "change:visibleText" (model,property) ->
 ```
