@@ -1,6 +1,6 @@
 ### Event system
 
-This component behaves according to the [BioJS 2 events guidelines]{https://github.com/biojs/biojs2/wiki/Event-systems). This means that the (1) Observer pattern is used and (2) the function have the same name `on`, `off`, `once`.
+This component behaves according to the [BioJS 2 events guidelines](https://github.com/biojs/biojs2/wiki/Event-systems). This means that the (1) Observer pattern is used and (2) the function have the same name `on`, `off`, `once`.
 
 However this component uses the mediator pattern, so you might listen to `g` - the event bus.
 
