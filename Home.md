@@ -19,7 +19,7 @@ The TOP-3 attributes of the MSA instance are:
 
 * [`seqs`](Models) the sequences (a Backbone [Collection](http://backbonejs.org/#Collection)) 
 * `el` the element itself
-* [`g`](g(lobals) globals you might want to change interactively.
+* [`g`](g(lobals)) globals you might want to change interactively.
 
 Help and support
 ---------------
