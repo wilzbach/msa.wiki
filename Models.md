@@ -2,7 +2,7 @@
 
 You can modify the model with [get](http://backbonejs.org/#Model-get) and [set](http://backbonejs.org/#Model-set).
 
-Sequence
+[Sequence](https://github.com/greenify/biojs-vis-msa/blob/master/src/model/Sequence.coffee)
 ---------
 
 ```
@@ -11,7 +11,22 @@ id: "" (unique!)
 seq: "" (e.g. AZEDNNM)
 ```
 
-SeqCollection
+[SeqCollection](https://github.com/greenify/biojs-vis-msa/blob/master/src/model/SequenceCol.coffee)
 -------------
 
 [Collection](http://backbonejs.org/#Collection) of sequences.
+
+example obj.
+```
+[{id: 1, name: "i1", seq: "ABC"},
+{id: 2, name: "i2b", seq: "DEF"}]
+```
+
+Cool stuff you can do:
+```
+msa.seqs.pluck('id') // [1,2] (mapping)
+msa.seqs.max(function(el){ el.get('name').length)) //  i2b (longest name)
+msa.seqs.reduce(function(memo, el){ memo += el.get('seq') } // ABCDEF (reducing)
+```
+
+There is even more possible - check it [out](http://backbonejs.org/#Collection).
