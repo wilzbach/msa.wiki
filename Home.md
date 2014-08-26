@@ -10,6 +10,17 @@ Important concepts
 * [Views](Views)
 * [G(lobals)](g(lobals))
 
+Customizing
+------------
+
+A good way to start is to have a look at the [menu](https://github.com/greenify/biojs-vis-msa/tree/master/src/menu/views) calls. Basically these calls show you how to interact with the MSA viewer.
+
+The TOP-3 attributes of the MSA instance are:
+
+* [`seqs`](Models) the sequences (a Backbone [Collection](http://backbonejs.org/#Collection)) 
+* `el` the element itself
+* [`g`](g(lobals) globals you might want to change interactively.
+
 Help and support
 ---------------
 
