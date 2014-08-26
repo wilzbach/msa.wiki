@@ -6,9 +6,10 @@ Important concepts
 -----------------
 
 * [Events](Events)
-* [Models](Models)
-* [Views](Views)
 * [G(lobals)](g(lobals))
+* [Models](Models)
+* [Structure](Structure)
+* [Views](Views)
 
 Customizing
 ------------
