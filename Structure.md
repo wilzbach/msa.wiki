@@ -1,5 +1,6 @@
-
 Views are hierarchical
+
+[![MSA Structure](http://i.imgur.com/HWCf22il.jpg)](http://i.imgur.com/HWCf22i.jpg)
 
 [MSA Main view](https://github.com/greenify/biojs-vis-msa/blob/master/src/msa.coffee)
 ---------------
