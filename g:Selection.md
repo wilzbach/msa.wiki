@@ -17,6 +17,9 @@ xStart: <int>
 xEnd: <int>
 ```
 
+Example [bin](http://jsbin.com/sesufi/1/edit).
+
+
 3) PosSelection (combination of Column and Row)
 -------------------------------------------------
 
