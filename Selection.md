@@ -19,6 +19,11 @@ xEnd: <int>
 3) PosSelection (combination of Column and Row)
 -------------------------------------------------
 
+```
+seqId: <string>
+xStart: <int>
+xEnd: <int>
+```
 The global selection obj is `msa.selcol`. It is a [Backbone collection](http://backbonejs.org/#Collection).
 
 ```
