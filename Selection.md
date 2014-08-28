@@ -1,5 +1,6 @@
 There are three different types of selection
 
+[See the source](https://github.com/greenify/biojs-vis-msa/tree/master/src/g/selection).
 
 1) RowSelection
 -----------------
