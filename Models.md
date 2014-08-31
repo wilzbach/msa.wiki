@@ -19,14 +19,14 @@ seq: "" (e.g. AZEDNNM)
 example obj.
 ```
 [{id: 1, name: "i1", seq: "ABC"},
-{id: 2, name: "i2b", seq: "DEF"}]
+{id: 2, name: "i2", seq: "DEF"}]
 ```
 
 Cool stuff you can do:
 ```
 msa.seqs.pluck('id') // [1,2] (mapping)
-msa.seqs.max(function(el){ el.get('name').length)) //  i2b (longest name)
-msa.seqs.reduce(function(memo, el){ memo += el.get('seq') } // ABCDEF (reducing)
+msa.seqs.max(function(el){ el.get('name').length)) //  i2 (longest name)
+msa.seqs.reduce(function(memo, el){ return memo += el.get('seq') } // ABCDEF (reducing)
 ```
 
 There is even more possible - check it [out](http://backbonejs.org/#Collection).
