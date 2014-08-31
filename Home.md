@@ -2,6 +2,8 @@ Welcome to the MSA wiki!
 
 Here is a list of pointers that help you to understand the structure of this project.
 
+_new_: This [talk](https://docs.google.com/presentation/d/11_TGbGBuhGfc4lwhRWEmM99LC8_JtBkAer7QeSY-SiY/) gives a introduction into the Model-View concept used in this MSA viewer
+
 Important concepts
 -----------------
 
