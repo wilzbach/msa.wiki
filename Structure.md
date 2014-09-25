@@ -1,5 +1,7 @@
 Views are hierarchical
 
+__Warning__: the `SeqBlock` now consists only of one canvas element.
+
 [![MSA Structure](http://i.imgur.com/zojI37ol.jpg)](http://i.imgur.com/zojI37o.jpg)
 
 [MSA Main view](https://github.com/greenify/biojs-vis-msa/blob/master/src/msa.coffee)
@@ -16,7 +18,7 @@ Views are hierarchical
      - x [LabelRowView](https://github.com/greenify/biojs-vis-msa/blob/master/src/views/labels/LabelRowView.coffee) (Array! for each row)
         - [LabelView](https://github.com/greenify/biojs-vis-msa/blob/master/src/views/labels/LabelView.coffee)
         - [MetaView](https://github.com/greenify/biojs-vis-msa/blob/master/src/views/labels/MetaView.coffee)
-    * [SeqBlock](https://github.com/greenify/biojs-vis-msa/blob/master/src/views/SeqBlock.coffee)
-      - x [SeqView](https://github.com/greenify/biojs-vis-msa/blob/master/src/views/SeqView.coffee) (Array! for each row)
+    * [CanvasSeqBlock](https://github.com/greenify/biojs-vis-msa/blob/master/src/views/SeqBlock.coffee)
+for each row)
 
 All elements listed are views or containers of views.
