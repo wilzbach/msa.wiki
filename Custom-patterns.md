@@ -1,0 +1,2 @@
+
+`pluginator.extend`
