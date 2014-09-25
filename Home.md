@@ -18,7 +18,7 @@ New to the MSA
 
 * [CoffeeScript 101](CoffeeScript-101)
 * [Dependencies](Dependencies)
-* [Glossar](Glossar) (over the tools used)
+* [Tools](Tools) (over the tools used)
 * [Package overview](Package-list)
 
 Customizing
