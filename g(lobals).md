@@ -1,4 +1,4 @@
-`g` is the [Mediator](http://en.wikipedia.org/wiki/Mediator_pattern) and event bus.
+`g` is the semiglobal namespace (for this msa instance) and is used as [Mediator](http://en.wikipedia.org/wiki/Mediator_pattern) and event bus.
 
 You can change any property of the `g` attribute.
 
