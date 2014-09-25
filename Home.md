@@ -1,4 +1,5 @@
 Welcome to the MSA wiki!
+This wiki is also open source and even you can edit it :)
 
 Here is a list of pointers that help you to understand the structure of this project.
 
