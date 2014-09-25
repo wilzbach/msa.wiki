@@ -4,7 +4,7 @@
 * [biojs-events](https://github.com/biojs/biojs-events): the recommended BioJS event system (= Backbone events)
 * [biojs-io-clustal](https://github.com/greenify/biojs-io-clustal): CLUSTAL parser
 * [biojs-io-fasta](https://github.com/greenify/biojs-io-fasta): FASTA parser
-* [biojs-model](https://github.com/biojs/biojs-model): 
+* [biojs-model](https://github.com/biojs/biojs-model): Standard BioJS data schemes
 * [biojs-vis-colorschemes](https://github.com/greenify/biojs-vis-colorschemes): A collection of popular color schemes 
 * [blueimp_canvastoblob](https://github.com/blueimp/JavaScript-Canvas-to-Blob): convert canvas elements into Blob objects
 * [browser-saveas](https://github.com/eligrey/FileSaver.js): HTML5 Polyfill for `saveAs`
