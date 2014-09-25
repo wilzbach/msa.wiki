@@ -1,4 +1,4 @@
-see also the [Glossar](Glossar).
+see also the [Tools](Tools).
 
 ### Dependencies
 
