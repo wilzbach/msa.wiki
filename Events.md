@@ -4,6 +4,9 @@ This component behaves according to the [BioJS 2 events guidelines](https://gith
 
 However this component uses the mediator pattern, so you might listen to `g` - the event bus.
 
+If you are trying to understand the Event handling of the views, this is mostly [delegated by Backbone](http://backbonejs.org/#View-delegateEvents).
+
+
 #### Rows
 
 ```ruby
