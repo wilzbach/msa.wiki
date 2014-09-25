@@ -9,7 +9,7 @@ You can change any property of the `g` attribute.
 * [vis](https://github.com/greenify/biojs-vis-msa/blob/master/src/g/visibility.coffee)  (visible subviews)
 * [zoomer](https://github.com/greenify/biojs-vis-msa/blob/master/src/g/zoomer.coffee) (width, height, fontsize ...)
 
-Every view will listen to the corresponding change events of this.
+Every view will listen to the corresponding change events.
 
 So to hide the markers, do a call like this:
 
@@ -20,5 +20,5 @@ msa.g.vis.set("conserv", false)
 You can also predefine those properties in the msa constructor:
 
 ```
-new msa({vis: {conserv: false}, ...})
+new msa({data: {vis: {conserv: false}, ...}})
 ```
