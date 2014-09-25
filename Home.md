@@ -8,7 +8,7 @@ Important concepts
 -----------------
 
 * [Events](Events)
-* [G(lobals)](g(lobals))
+* [G(lobals)](g(lobals)) (Config objects)
 * [Models](Models)
 * [Structure](Structure)
 * [Views](Views)
