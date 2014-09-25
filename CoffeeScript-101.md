@@ -9,12 +9,14 @@ abbreviations
 * (args) ->  [...] = `function (args) { [...] }`
 * `p unless true` -> `if (!true) {p;}`
 * `?` is the existence operator (-> `typeof foo !== "undefined" && foo !== null;`)
-
+* `is` = `===`, (`isnt` = `!==`)
+* `and` = `&&`, `or` = `||`
 
 syntax rules
 ------------
 
-* CS does not require parenthesis (add them in complicated cases - it isn't Haskell)
+* you don't need to write `var` -> no leaks
+* CS does not require parenthesis (add them in really complicated cases - it isn't Haskell)
 * CS does not require semi-colons
 * CS does not require a return statement (it will return the latest value used)
-* indentation has a meaning (mostly a dictionary, you need to indent function blocks)
+* indentation and whitespace matters (mostly a dictionary, you need to indent function blocks)
