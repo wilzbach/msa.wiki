@@ -1,3 +1,5 @@
+see also the [Dependencies](Dependencies).
+
 ### Gulp (build system)
 
 This project uses gulp, "the streaming build system". The gulp github page doesn't say what gulp does. Wikipedia stub says "The General Utility Lattice Package", a non-sense name. and says "a program for performing a variety of types of simulation on materials ... also pretty meaningless. From http://www.smashingmagazine.com/2014/06/11/building-with-gulp/ we have "Gulp is a build system, meaning that you can use it to automate common tasks in the development of a website. It's built on Node.js, and both the Gulp source and your Gulp file, where you define tasks, are written in JavaScript (or something like CoffeeScript, if you so choose). This makes it perfect if you're a front-end developer: You can write tasks to lint your JavaScript and CSS, parse your templates, and compile your LESS when the file has changed (and these are just a few examples), and in a language that you're probably already familiar with."
