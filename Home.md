@@ -13,6 +13,12 @@ Important concepts
 * [Structure](Structure)
 * [Views](Views)
 
+New to the MSA
+--------------
+
+* [Dependencies](https://github.com/greenify/biojs-vis-msa/wiki/Dependencies)
+* [Glossar](https://github.com/greenify/biojs-vis-msa/wiki/Glossar)
+
 Customizing
 ------------
 
