@@ -10,3 +10,57 @@
 * [browser-saveas](https://github.com/eligrey/FileSaver.js): HTML5 Polyfill for `saveAs`
 * [jbone](https://github.com/kupriyanenko/jbone): JavaScript Library for DOM manipulation. Replacement jQuery for Backbone in browsers (super light-weight!)
 * [underscore](http://underscorejs.org/): whole mess of useful functional programming helpers
+
+
+Dev dependencies
+-----------------
+
+(see the `package.json` to be up-to-date)
+
+### building the project
+
+* browserify
+* coffee-script
+* coffeeify
+* uglify-js
+
+### running it
+
+* biojs-sniper
+* watchify
+
+### gulp: build tools
+
+* deepcopy: deep copy for objects
+* gulp
+* gulp-browserify
+* gulp-chmod
+* gulp-coffeelint
+* gulp-concat
+* gulp-gzip
+* gulp-minify-css
+* gulp-mocha
+* gulp-mocha-phantomjs
+* gulp-mocha-selenium
+* gulp-rename
+* gulp-rimraf
+* gulp-ruby-sass
+* gulp-run
+* gulp-uglify
+* gulp-util
+* gulp-watch
+* mkdirp
+* shelljs
+
+### testing
+
+* chai
+* mocha
+* mocha-phantomjs
+* phantomjs
+* nock
+
+### other: doc, style
+
+* codo: coffeescript doc (no longer used)
+* coffeelint: coffeescript liniting (enforcing a style guide)
