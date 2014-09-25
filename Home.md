@@ -16,8 +16,10 @@ Important concepts
 New to the MSA
 --------------
 
-* [Dependencies](https://github.com/greenify/biojs-vis-msa/wiki/Dependencies)
-* [Glossar](https://github.com/greenify/biojs-vis-msa/wiki/Glossar)
+* [CoffeeScript 101](CoffeeScript-101)
+* [Dependencies](Dependencies)
+* [Glossar](Glossar) (over the tools used)
+* [Package overview](Package-list)
 
 Customizing
 ------------
