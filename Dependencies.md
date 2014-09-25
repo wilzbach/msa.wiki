@@ -19,17 +19,19 @@ Dev dependencies
 
 ### building the project
 
-* browserify
-* coffee-script
-* coffeeify
-* uglify-js
+* [browserify](http://browserify.org/): require modules in the browser
+* [coffee-script](http://coffeescript.org/): CoffeeScript is an attempt to expose the good parts of JavaScript 
+* [coffeeify](https://github.com/jnordberg/coffeeify): browserify transform to compile coffee-script automatically
+* [uglify-js](https://github.com/mishoo/UglifyJS2): JavaScript parser / mangler / compressor / beautifier toolkit
 
 ### running it
 
-* biojs-sniper
-* watchify
+* [biojs-sniper](https://github.com/biojs/biojs-sniper): CLI Server for Snippets
+* [watchify](https://github.com/substack/watchify): watch mode for browserify builds
 
-### gulp: build tools
+### [gulp](https://github.com/gulpjs/gulp/): build tools
+
+> streaming build system
 
 * deepcopy: deep copy for objects
 * gulp
@@ -49,18 +51,17 @@ Dev dependencies
 * gulp-uglify
 * gulp-util
 * gulp-watch
-* mkdirp
-* shelljs
+* mkdirp: cross-browser `mkdir -p`
+* shelljs: cross-browser shell support
 
 ### testing
 
-* chai
-* mocha
-* mocha-phantomjs
-* phantomjs
-* nock
+* [chai](https://github.com/chaijs/chai): BDD / TDD assertion framework for node.js
+* [mocha](https://github.com/visionmedia/mocha): simple, flexible, fun javascript test framework for node.js & the browser
+* [mocha-phantomjs](https://github.com/metaskills/mocha-phantomjs): PhantomJS Runners for Mocha
+* [phantomjs](https://github.com/ariya/phantomjs): Scriptable Headless WebKit
 
-### other: doc, style
+### outdated: doc, style
 
 * codo: coffeescript doc (no longer used)
-* coffeelint: coffeescript liniting (enforcing a style guide)
+* coffeelint: coffeescript liniting (enforcing a style guide, not heavily used)
