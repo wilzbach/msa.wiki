@@ -1,8 +1,7 @@
-
 1. [msa](#msa): the main class that wraps everything together
-*. [algo](#algo): used algorithms
-*. [bone](#bone): patched backbone version with jBone and own view type (pluginator) with children support
-*. [g](#g): global configuration object
+* [algo](#algo): used algorithms
+* [bone](#bone): patched backbone version with jBone and own view type (pluginator) with children support
+* [g](#g): global configuration object
 * [menu](#menu): render the menu
 * [model](#model): models in the project
 * [views](#views): all different views to represent the models
