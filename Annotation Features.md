@@ -6,6 +6,20 @@ The parse is implemented as [biojs-io-gff](https://github.com/greenify/biojs-io-
 
 * indexes start at `0`
 
+## How to add features/annotations to the MSA
+
+```
+var xhr = require("xhr");
+xhr("./data/fer1.gff3", function(err, request, body) {
+  var features = gffParser.parseSeqs(body);
+  m.seqs.addFeatures(features);
+});
+```
+
+* you can choose your favorite library to do the XHR-Request
+* you can add the features independently to the loading of the sequences
+* you can remove all features by `msa.seqs.removeAllFeatures()`
+
 ## Jalview feature format
 
 ```
