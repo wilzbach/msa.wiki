@@ -6,7 +6,7 @@ The parse is implemented as [biojs-io-gff](https://github.com/greenify/biojs-io-
 
 * indexes start at `0`
 
-## Simplified Jalview feature format
+## Jalview feature format
 
 ```
 domain	red
