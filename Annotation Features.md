@@ -9,7 +9,7 @@ The parse is implemented as [biojs-io-gff](https://github.com/greenify/biojs-io-
 ## How to add features/annotations to the MSA
 
 ```
-var xhr = require("xhr");
+var xhr = msa.io.xhr;
 var gff = msa.io.gff;
 xhr("./data/fer1.gff3", function(err, request, body) {
   var features = gffParser.parseSeqs(body);
@@ -20,7 +20,8 @@ xhr("./data/fer1.gff3", function(err, request, body) {
 * you can choose your favorite library to do the XHR-Request
 * you can add the features independently to the loading of the sequences
 * you can remove all features by `msa.seqs.removeAllFeatures()`
-* instead of `msa.io.gff` is the convenient form for `require("biojs-io-gff")`
+* `msa.io.xhr` is the convenient form for `require("xhr")`
+* `msa.io.gff` is the convenient form for `require("biojs-io-gff")`
 `
 ## Jalview feature format
 
