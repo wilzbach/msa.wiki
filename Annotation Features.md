@@ -1,6 +1,6 @@
 You can either import [GFF3](http://www.sequenceontology.org/gff3.shtml) or the [Jalview feature format](http://www.jalview.org/help/html/features/featuresFormat.html)
 
-The parse is implemented as [biojs-io-gff](https://github.com/greenify/biojs-io-gff).
+The parser is implemented as [biojs-io-gff](https://github.com/greenify/biojs-io-gff).
 
 ## Small gotchas
 
