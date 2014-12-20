@@ -10,6 +10,7 @@ The parse is implemented as [biojs-io-gff](https://github.com/greenify/biojs-io-
 
 ```
 var xhr = require("xhr");
+var gff = require("biojs-io-gff");
 xhr("./data/fer1.gff3", function(err, request, body) {
   var features = gffParser.parseSeqs(body);
   m.seqs.addFeatures(features);
