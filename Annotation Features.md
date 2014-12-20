@@ -12,7 +12,7 @@ The parser is implemented in [biojs-io-gff](https://github.com/greenify/biojs-io
 var xhr = msa.io.xhr;
 var gff = msa.io.gff;
 xhr("./data/fer1.gff3", function(err, request, body) {
-  var features = gffParser.parseSeqs(body);
+  var features = gff.parseSeqs(body);
   msaInstance.seqs.addFeatures(features);
 });
 ```
