@@ -10,17 +10,18 @@ The parse is implemented as [biojs-io-gff](https://github.com/greenify/biojs-io-
 
 ```
 var xhr = require("xhr");
-var gff = require("biojs-io-gff");
+var gff = msa.io.gff;
 xhr("./data/fer1.gff3", function(err, request, body) {
   var features = gffParser.parseSeqs(body);
-  m.seqs.addFeatures(features);
+  msaInstance.seqs.addFeatures(features);
 });
 ```
 
 * you can choose your favorite library to do the XHR-Request
 * you can add the features independently to the loading of the sequences
 * you can remove all features by `msa.seqs.removeAllFeatures()`
-
+* instead of `msa.io.gff` is the convenient form for `require("biojs-io-gff")`
+`
 ## Jalview feature format
 
 ```
