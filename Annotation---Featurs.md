@@ -21,7 +21,7 @@ endgroup	secondarystructure
 
 ```
 <description> <id> <sequenceIndex(opt.)> <start> <end> <type> <scopt(opt.)>
-``
+```
 
 * tab-separated file
 * this format doesn't allow comments
