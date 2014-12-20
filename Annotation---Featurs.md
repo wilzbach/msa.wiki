@@ -1,5 +1,10 @@
 You can either import [GFF3](http://www.sequenceontology.org/gff3.shtml) or the [Jalview feature format](http://www.jalview.org/help/html/features/featuresFormat.html)
 
+The parse is implemented as [biojs-io-gff](https://github.com/greenify/biojs-io-gff).
+
+## Small gotchas
+
+* indexes start at `0`
 
 ## Simplified Jalview feature format
 
@@ -14,21 +19,29 @@ PDB secondary structure annotation	FER1_SPIOL	-1	74	80	helix
 endgroup	secondarystructure
 ```
 
+```
+<description> <id> <sequenceIndex(opt.)> <start> <end> <type> <scopt(opt.)>
+``
+
 * tab-separated file
 * this format doesn't allow comments
+* a sequence index of `-1`: access by ID
 
+[more](http://www.jalview.org/help/html/features/featuresFormat.html)
 
 ## GFF3
 
 ```
 ##gff-version 3
-ctg123 . gene            10  90  .  +  .  ID=gene00001;Name=EDEN
-ctg123 . TF_binding_site 20  32  .  +  .  ID=tfbs00001;Parent=gene00001
-ctg123 . mRNA            50  90  .  +  .  ID=mRNA00001;Parent=gene00001;Name=EDEN.1
-ctg123 . mRNA            60  65  .  +  .  ID=mRNA00002;Parent=gene00001;Name=EDEN.2
-ctg123 . mRNA            13  40  .  +  .  ID=mRNA00003;Parent=gene00001;Name=EDEN.3
+ctg123 . gene            10  90  .  +  .  Name=EDEN;Color=green
+ctg123 . TF_binding_site 20  32  .  +  .  Name=TF binding site;Color=red
+ctg123 . mRNA            60  65  .  +  .  Name=EDEN.2;Color=blue
+ctg123 . mRNA            13  40  .  +  .  Parent=gene00001;Name=EDEN.3;ID=mRNA00003
 ```
 
+```
+<id> <source(opt)> <type> <start> <stop> <score(opt)> <strand(opt)> <phase(opt)> <attributes(opt)>
+```
 
 * tab-separated file
 * `.` is `undefined`
@@ -37,3 +50,6 @@ ctg123 . mRNA            13  40  .  +  .  ID=mRNA00003;Parent=gene00001;Name=EDE
 * define
  - colors with `Color`
  - text with `Name`
+* `Parent` and `ID` are optional
+
+[more](http://www.sequenceontology.org/gff3.shtml)
