@@ -10,8 +10,10 @@ Help and support
 
 Here is a list of pointers that help you to understand the structure of this project.
 
-Important concepts
------------------
+Developers
+----------
+
+### Important concepts
 
 * [Events](Events)
 * [G(lobals)](g(lobals)) (Config objects)
@@ -21,15 +23,13 @@ Important concepts
 
 __new__: This [talk](https://docs.google.com/presentation/d/11_TGbGBuhGfc4lwhRWEmM99LC8_JtBkAer7QeSY-SiY/) gives a introduction into the Model-View concept used in this MSA viewer
 
-New to the MSA
---------------
+### New to the MSA
 
 * [Dependencies](Dependencies)
 * [Tools](Tools) (over the tools used)
 * [Package overview](Package-list)
 
-Customizing
-------------
+### Customizing
 
 A good way to start is to have a look at the [menu](https://github.com/greenify/biojs-vis-msa/tree/master/src/menu/views) calls. Basically these calls show you how to interact with the MSA viewer.
 
