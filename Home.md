@@ -6,7 +6,7 @@ Information for Users
 --------------------------
 
 The MSAViewer is a quick and easy visualization and analysis tool for Multiple Sequence Alignment (MSA) data of any size. 
-The [User manual](User-manual) page provides information on how to use the MSAViewer and its core features, which include interactive navigation through the alignment, application of popular color schemes, sorting, selecting and filtering. 
+The [User manual](User-manual) page provides information on how to use the MSAViewer and described its core features including interactive navigation through the alignment, application of popular color schemes, sorting, selecting and filtering. 
 
 Information for Developers
 --------------------------
