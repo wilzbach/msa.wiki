@@ -36,9 +36,6 @@ The TOP-3 attributes of the MSA instance are:
 Help and support
 ---------------
 
-Either have a look whether your question is already answered:
-
 * [User manual](User-manual)
-
-Otherwise ping us on #biojs, [gitter](https://gitter.im/greenify/biojs-vis-msa)
-For plain old email conversation, use this [contact info](https://www.npmjs.org/~greenify).
+* Don't hesitate to open issue on Github
+* Feel free to ping us on the [Gitter live chat](https://gitter.im/msa/msa)
