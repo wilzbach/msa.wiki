@@ -2,16 +2,15 @@ Welcome to the MSAViewer wiki!
 
 This wiki is also open source and even you can edit it :)
 
-Help and support
----------------
+Information for Users
+--------------------------
 
-* [User manual](User-manual) - Information for users
-* Don't hesitate to open issue on [Github](https://github.com/wilzbach/msa/issues/new)
-* Feel free to ping us on the [Gitter live chat](https://gitter.im/msa/msa)
+The MSAViewer is a quick and easy visualization and analysis tool for Multiple Sequence Alignment (MSA) data of any size. 
+The [User manual](User-manual) page provides information on how to use the MSAViewer and its core features, which include interactive navigation through the alignment, application of popular color schemes, sorting, selecting and filtering. 
 
-Here is a list of pointers that help you to understand the structure of this project.
+Try out the MSAViewer now!
 
-Information for developers
+Information for Developers
 --------------------------
 
 ### Important concepts
@@ -39,3 +38,9 @@ The TOP-3 attributes of the MSA instance are:
 * [`seqs`](Models) the sequences (a Backbone [Collection](http://backbonejs.org/#Collection)) 
 * `el` the element itself
 * [`g`](g(lobals)) globals you might want to change interactively.
+
+Help and Support
+---------------
+
+* Don't hesitate to open issue on [Github](https://github.com/wilzbach/msa/issues/new)
+* Feel free to ping us on the [Gitter live chat](https://gitter.im/msa/msa)
