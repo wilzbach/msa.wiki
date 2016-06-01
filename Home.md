@@ -1,3 +1,5 @@
+Welcome to the MSAViewer wiki!
+
 This wiki is also open source and even you can edit it :)
 
 Help and support
