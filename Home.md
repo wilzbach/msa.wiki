@@ -4,7 +4,7 @@ This wiki is also open source and even you can edit it :)
 Help and support
 ---------------
 
-* [User manual](User-manual)
+* [User manual](User-manual) - Information for users
 * Don't hesitate to open issue on [Github](https://github.com/wilzbach/msa/issues/new)
 * Feel free to ping us on the [Gitter live chat](https://gitter.im/msa/msa)
 
