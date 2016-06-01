@@ -5,6 +5,7 @@ Input Data:
 1. MSA in FASTA or CLUSTAL formats 
 2. Sequence annotation in GFFv3 or JalView format
 3. Phylogenetic tree in Newick format
+
 Once the MSA file is uploaded, the alignment can be visualized in two panels: the main panel and the overview (bird’s eye view) panel.
 
 User’s control:
