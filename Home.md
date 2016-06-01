@@ -17,7 +17,6 @@ Important concepts
 New to the MSA
 --------------
 
-* [CoffeeScript 101](CoffeeScript-101)
 * [Dependencies](Dependencies)
 * [Tools](Tools) (over the tools used)
 * [Package overview](Package-list)
