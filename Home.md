@@ -37,6 +37,12 @@ The TOP-3 attributes of the MSA instance are:
 * `el` the element itself
 * [`g`](g(lobals)) globals you might want to change interactively.
 
+### Packages used by MSAViewer
+
+* tnt - phylogenetic tree visualization
+* stat.seqs - consensus sequence calculation and visaualization
+* xxx - sequence logo visualization
+
 Help and Support
 ---------------
 
