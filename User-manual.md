@@ -1,7 +1,7 @@
 
 Input Data:
 -----------
-Data files can be provided to the MSAViewer via URL, file upload or through drag & drop.
+Data files can be provided to the MSAViewer in the following formats:
 
 1. MSA in FASTA or CLUSTAL formats. Example file in CLUSTAL format.
 2. Sequence annotation in GFFv3 or JalView format. Example file in GFFv3 format.
