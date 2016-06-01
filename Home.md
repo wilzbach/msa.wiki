@@ -1,9 +1,14 @@
 Welcome to the MSA wiki!
 This wiki is also open source and even you can edit it :)
 
-Here is a list of pointers that help you to understand the structure of this project.
+Help and support
+---------------
 
-__new__: This [talk](https://docs.google.com/presentation/d/11_TGbGBuhGfc4lwhRWEmM99LC8_JtBkAer7QeSY-SiY/) gives a introduction into the Model-View concept used in this MSA viewer
+* [User manual](User-manual)
+* Don't hesitate to open issue on Github
+* Feel free to ping us on the [Gitter live chat](https://gitter.im/msa/msa)
+
+Here is a list of pointers that help you to understand the structure of this project.
 
 Important concepts
 -----------------
@@ -13,6 +18,8 @@ Important concepts
 * [Models](Models)
 * [Structure](Structure)
 * [Views](Views)
+
+__new__: This [talk](https://docs.google.com/presentation/d/11_TGbGBuhGfc4lwhRWEmM99LC8_JtBkAer7QeSY-SiY/) gives a introduction into the Model-View concept used in this MSA viewer
 
 New to the MSA
 --------------
@@ -31,10 +38,3 @@ The TOP-3 attributes of the MSA instance are:
 * [`seqs`](Models) the sequences (a Backbone [Collection](http://backbonejs.org/#Collection)) 
 * `el` the element itself
 * [`g`](g(lobals)) globals you might want to change interactively.
-
-Help and support
----------------
-
-* [User manual](User-manual)
-* Don't hesitate to open issue on Github
-* Feel free to ping us on the [Gitter live chat](https://gitter.im/msa/msa)
