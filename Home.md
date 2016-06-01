@@ -5,7 +5,7 @@ Help and support
 ---------------
 
 * [User manual](User-manual)
-* Don't hesitate to open issue on Github
+* Don't hesitate to open issue on [Github](https://github.com/wilzbach/msa/issues/new)
 * Feel free to ping us on the [Gitter live chat](https://gitter.im/msa/msa)
 
 Here is a list of pointers that help you to understand the structure of this project.
