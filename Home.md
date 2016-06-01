@@ -10,8 +10,8 @@ Help and support
 
 Here is a list of pointers that help you to understand the structure of this project.
 
-Information for developer
--------------------------
+Information for developers
+--------------------------
 
 ### Important concepts
 
