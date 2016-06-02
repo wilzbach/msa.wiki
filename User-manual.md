@@ -3,9 +3,9 @@ Input Data:
 -----------
 Data files can be provided to the MSAViewer in the following formats:
 
-1. MSA in FASTA or CLUSTAL formats. Example file in CLUSTAL format.
-2. Sequence annotation in GFFv3 or JalView format. Example file in GFFv3 format.
-3. Phylogenetic tree in Newick format. Example file in Newick format.
+1. MSA in FASTA or CLUSTAL formats. [Example file in CLUSTAL format](https://ndownloader.figshare.com/files/5324809)
+2. Sequence annotation in GFFv3 or JalView format. [Example file in GFFv3 format](https://ndownloader.figshare.com/articles/3409348).
+3. Phylogenetic tree in Newick format. [Example file in Newick format](https://ndownloader.figshare.com/files/5324812)
 
 Once the MSA file is uploaded, the alignment can be visualized in two panels: the main panel and the overview (bird’s eye view) panel.
 
