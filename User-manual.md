@@ -3,8 +3,8 @@ Input Data:
 -----------
 Data files can be provided to the MSAViewer in the following formats:
 
-1. MSA in FASTA or CLUSTAL formats. [Example file in CLUSTAL format.](https://raw.githubusercontent.com/wilzbach/msa/master/snippets/data/VP24_Filoviridae/VP24_Filoviridae-alignment-annotation.gff)
-2. Sequence annotation in GFFv3 or JalView format. [Example file in GFFv3 format](https://raw.githubusercontent.com/wilzbach/msa/master/snippets/data/VP24_Filoviridae/VP24_Filoviridae-alignment-clustal.aln).
+1. MSA in FASTA or CLUSTAL formats. [Example file in CLUSTAL format.](https://raw.githubusercontent.com/wilzbach/msa/master/snippets/data/VP24_Filoviridae/VP24_Filoviridae-alignment-clustal.aln)
+2. Sequence annotation in GFFv3 or JalView format. [Example file in GFFv3 format](https://raw.githubusercontent.com/wilzbach/msa/master/snippets/data/VP24_Filoviridae/VP24_Filoviridae-alignment-annotation.gff).
 3. Phylogenetic tree in Newick format. [Example file in Newick format.](https://raw.githubusercontent.com/wilzbach/msa/master/snippets/data/VP24_Filoviridae/VP24_Filoviridae-alignment-tree.newick)
 
 Once the MSA file is uploaded, the alignment can be visualized in two panels: the main panel and the overview (bird’s eye view) panel.
