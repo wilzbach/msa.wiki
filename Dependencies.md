@@ -12,6 +12,6 @@ see also the [Tools](Tools).
 * [browser-saveas](https://github.com/eligrey/FileSaver.js): HTML5 Polyfill for `saveAs`
 * [jbone](https://github.com/kupriyanenko/jbone): JavaScript Library for DOM manipulation. Replacement jQuery for Backbone in browsers (super light-weight!)
 * [underscore](http://underscorejs.org/): whole mess of useful functional programming helpers
-* [tnt]: phylogenetic tree visualizer
+* [tnt](https://github.com/tntvis/tnt): phylogenetic tree visualizer
 * [stat.seqs](https://github.com/wilzbach/stat.seqs): allows various operations with sequences, including calculation of the consensus sequence
 * [biojs-vis-seqlogo](https://github.com/wilzbach/biojs-vis-seqlogo): sequence logo visualizer
