@@ -14,4 +14,4 @@ see also the [Tools](Tools).
 * [underscore](http://underscorejs.org/): whole mess of useful functional programming helpers
 * [tnt]: phylogenetic tree visualizer
 * [stat.seqs](https://github.com/wilzbach/stat.seqs): allows various operations with sequences, including calculation of the consensus sequence
-* [xxx]: sequence logo visualizer
+* [biojs-vis-seqlogo](https://github.com/wilzbach/biojs-vis-seqlogo): sequence logo visualizer
