@@ -13,5 +13,5 @@ see also the [Tools](Tools).
 * [jbone](https://github.com/kupriyanenko/jbone): JavaScript Library for DOM manipulation. Replacement jQuery for Backbone in browsers (super light-weight!)
 * [underscore](http://underscorejs.org/): whole mess of useful functional programming helpers
 * [tnt]: phylogenetic tree visualizer
-* [stat.seqs]: allows various operations with sequences, including calculation of the consensus sequence
+* [stat.seqs](https://github.com/wilzbach/stat.seqs): allows various operations with sequences, including calculation of the consensus sequence
 * [xxx]: sequence logo visualizer
